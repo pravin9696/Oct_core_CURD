@@ -1,0 +1,22 @@
+﻿@model Student
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head><title></title></head>
+    <body> 
+        <h2>@ViewBag.msg</h2>
+        <form asp-action="AddStudent" asp-controller="Student" method="post"> 
+         <table>
+            <tr><td><label asp-for="Roll"></label></td><td><input type="text" asp-for="Roll" /></td></tr>
+            <tr><td>Name of Student</td><td><input type="text" asp-for="Name" /></td></tr>
+            <tr><td>date of Birth</td><td><input type="date" asp-for="DOB" /></td></tr>
+            <tr><td>Total Marks</td><td><input type="text" asp-for="Totalmarks" /></td></tr>
+            <tr><td colspan="2"><input type="submit" value="Add Student" /></td></tr>
+         </table>    
+    </form>
+    </body>
+</html>
